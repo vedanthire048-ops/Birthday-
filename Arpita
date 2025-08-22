@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Birthday Arpita 🎉</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Arial', sans-serif;
+        background: linear-gradient(135deg, #ffe6f0, #e6e6ff, #e6f7ff);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+      }
+      .card {
+        background: white;
+        border-radius: 20px;
+        padding: 40px;
+        max-width: 600px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      }
+      h1 {
+        color: #7e22ce;
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+      }
+      p {
+        font-size: 1.2rem;
+        color: #444;
+        margin-bottom: 15px;
+      }
+      .icons {
+        font-size: 2rem;
+        margin: 15px 0;
+      }
+      .button {
+        background: #7e22ce;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-size: 1.1rem;
+      }
+      .button:hover {
+        background: #6b21a8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>🎉 Happy Birthday Arpita 🎉</h1>
+      <p>I’m so grateful to have you in my life. You’ve turned so many ordinary days into memories I’ll never forget.</p>
+      <p>Snowy must be so big now — I still remember when you first introduced me to him, so tiny and cute 🐶💖.</p>
+      <p>No matter how much time passes, you’ll always be the one I love talking to, the one who makes me smile without even trying.</p>
+      <p>Wishing you all the happiness, love, and success today and always. 💖</p>
+      <div class="icons">🎂 🎁 💖</div>
+      <a href="#" class="button">🎂 Make a Wish 🎂</a>
+    </div>
+  </body>
+</html>
