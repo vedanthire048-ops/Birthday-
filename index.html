@@ -1,0 +1,77 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>I’m Sorry, Arpita 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      text-align: center;
+      color: #333;
+    }
+    .container {
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      max-width: 600px;
+      width: 90%;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #ff4d6d;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 1.2rem;
+      margin: 10px 0;
+    }
+    button {
+      margin-top: 20px;
+      padding: 12px 20px;
+      font-size: 1rem;
+      font-weight: bold;
+      color: white;
+      background: linear-gradient(135deg, #ff4d6d, #ff9a9e);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      opacity: 0.9;
+    }
+    #messages {
+      display: none;
+      margin-top: 20px;
+      animation: fadeIn 1s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>I’m Sorry, Arpita 💖</h1>
+    <p>You are the one I want to hear daily. You are my favourite person.</p>
+    <button onclick="showMessages()">Click to Read More</button>
+    <div id="messages">
+      <p>💌 I don’t like when we fight, because I can’t stay upset with you.</p>
+      <p>💌 You’re not just my best friend, you’re my happy place.</p>
+      <p>💌 Every little thing reminds me of you, because you mean that much.</p>
+      <p>💌 Please accept my sorry 🙏 I just want to see you smile again.</p>
+    </div>
+  </div>  <script>
+    function showMessages(){
+      document.getElementById('messages').style.display = 'block';
+    }
+  </script></body>
+</html>
